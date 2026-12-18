@@ -2,7 +2,7 @@
   "site": {
     "name": "Petromark SRL",
     "subtitle": "Catálogo de herramientas",
-    "updated": "2026-11-16"
+    "updated": "2026-12-18"
   },
   "tools": [
     {
@@ -353,6 +353,23 @@
           "name": "ConciliadorIVA.zip",
           "path": "files/conciliadorIVA/ConciliadorIVA.zip",
           "size": "10"
+        }
+      ]
+    },
+    {
+      "id": "control-pdf",
+      "name": "Control PDF",
+      "shortDescription": "Control de PDF - SAP",
+      "longDescription": "Controla si existe las facturas cargadas en un directorio.",
+      "category": "Contabilidad",
+      "version": "1.0.0",
+      "updated": "2026-12-18",
+      "icon": "🔍",
+      "files": [
+        {
+          "name": "control-pdf.zip",
+          "path": "files/control-pdf/control-pdf.zip",
+          "size": "20"
         }
       ]
     }
